@@ -1,0 +1,168 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的 — SKY</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="df26cd3c03d9962a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-pink': '#FF7BAC',
+        'blush-bg': '#FFF5F8',
+        'surface-card': '#FFFFFF',
+        'petal-soft': '#FFD9E3',
+        'petal-tint': '#FFECF0',
+        'pink-deep': '#A53363',
+        'pink-ink': '#3E001E',
+        'ink': '#23191C',
+        'ink-muted': '#695B5E',
+        'ink-subtle': '#837377',
+        'border-soft': '#F1DEE2',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-blush-bg text-ink antialiased">
+  <div class="mx-auto flex min-h-screen max-w-md flex-col bg-blush-bg pb-3xl">
+    <header class="px-xl pt-xl pb-md">
+      <h1 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-ink">我的</h1>
+    </header>
+
+    <main class="flex flex-1 flex-col gap-xl px-xl pb-3xl">
+      <section aria-label="個人資料" class="flex items-center gap-lg">
+        <div class="h-20 w-20 shrink-0 rounded-full bg-petal-soft shadow-sm" role="img" aria-label="sky 的粉紅色頭像"></div>
+        <div class="flex flex-col gap-xs">
+          <h2 class="font-headline text-title-lg text-ink" data-design-text-token="title-lg">暱稱：sky</h2>
+          <p class="font-body text-body-md text-ink-muted" data-design-text-token="body-md">NCTzen・台灣</p>
+        </div>
+      </section>
+
+      <section aria-label="交易統計" class="grid grid-cols-3 gap-md">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col items-center gap-xs rounded-lg bg-surface-card p-lg text-center shadow-sm">
+          <p class="font-display text-headline-lg text-pink-deep tabular-nums" data-design-text-token="headline-lg">3</p>
+          <p class="font-label text-label-md text-ink-muted" data-design-text-token="label-md">發布</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col items-center gap-xs rounded-lg bg-surface-card p-lg text-center shadow-sm">
+          <p class="font-display text-headline-lg text-pink-deep tabular-nums" data-design-text-token="headline-lg">12</p>
+          <p class="font-label text-label-md text-ink-muted" data-design-text-token="label-md">收藏</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col items-center gap-xs rounded-lg bg-surface-card p-lg text-center shadow-sm">
+          <p class="font-display text-headline-lg text-pink-deep tabular-nums" data-design-text-token="headline-lg">5</p>
+          <p class="font-label text-label-md text-ink-muted" data-design-text-token="label-md">售出</p>
+        </article>
+      </section>
+
+      <nav aria-label="個人功能選單" class="flex flex-col gap-md">
+        <a href="#my-listings" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between rounded-lg bg-surface-card px-xl py-lg shadow-sm transition-colors duration-state-change hover:bg-petal-tint">
+          <span class="font-title text-title-md text-ink" data-design-text-token="title-md">我的發布</span>
+          <span class="material-symbols-outlined text-title-md text-ink-muted" aria-hidden="true">chevron_right</span>
+        </a>
+
+        <a href="#my-favorites" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between rounded-lg bg-surface-card px-xl py-lg shadow-sm transition-colors duration-state-change hover:bg-petal-tint">
+          <span class="font-title text-title-md text-ink" data-design-text-token="title-md">我的收藏</span>
+          <span class="material-symbols-outlined text-title-md text-ink-muted" aria-hidden="true">chevron_right</span>
+        </a>
+
+        <a href="#transactions" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between rounded-lg bg-surface-card px-xl py-lg shadow-sm transition-colors duration-state-change hover:bg-petal-tint">
+          <span class="font-title text-title-md text-ink" data-design-text-token="title-md">交易紀錄</span>
+          <span class="material-symbols-outlined text-title-md text-ink-muted" aria-hidden="true">chevron_right</span>
+        </a>
+
+        <a href="#settings" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between rounded-lg bg-surface-card px-xl py-lg shadow-sm transition-colors duration-state-change hover:bg-petal-tint">
+          <span class="font-title text-title-md text-ink" data-design-text-token="title-md">設定</span>
+          <span class="material-symbols-outlined text-title-md text-ink-muted" aria-hidden="true">chevron_right</span>
+        </a>
+      </nav>
+    </main>
+
+    <nav aria-label="主要導覽列" class="fixed bottom-0 left-1/2 z-30 w-full max-w-md -translate-x-1/2 border-t border-border-soft bg-surface-card px-md pb-md pt-sm shadow-lg">
+      <div class="grid grid-cols-5 items-end text-center">
+        <a href="../home/Home.html" class="flex flex-col items-center gap-xs py-xs text-ink-muted hover:text-pink-deep">
+          <span class="font-label text-label-md" data-design-text-token="label-md">首頁</span>
+        </a>
+        <a href="#categories" class="flex flex-col items-center gap-xs py-xs text-ink-muted hover:text-pink-deep">
+          <span class="font-label text-label-md" data-design-text-token="label-md">分類</span>
+        </a>
+        <div class="flex flex-col items-center gap-xs">
+          <a href="../publish/Publish.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="發布商品" class="-mt-2xl inline-flex h-12 w-12 items-center justify-center rounded-full bg-brand-pink text-pink-ink shadow-md transition-transform duration-state-change hover:opacity-90 active:scale-95">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add</span>
+          </a>
+          <span class="font-label text-label-md text-ink-muted" data-design-text-token="label-md">發布</span>
+        </div>
+        <a href="#favorites" class="flex flex-col items-center gap-xs py-xs text-ink-muted hover:text-pink-deep">
+          <span class="font-label text-label-md" data-design-text-token="label-md">收藏</span>
+        </a>
+        <a href="../profile/Profile.html" aria-current="page" class="flex flex-col items-center gap-xs py-xs text-pink-deep">
+          <span class="font-label text-label-md" data-design-text-token="label-md">我的</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+
+</body></html>

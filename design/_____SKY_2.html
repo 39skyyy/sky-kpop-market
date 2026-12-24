@@ -1,0 +1,165 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>發布 — SKY</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="df26cd3c03d9962a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-pink': '#FF7BAC',
+        'blush-bg': '#FFF5F8',
+        'surface-card': '#FFFFFF',
+        'petal-soft': '#FFD9E3',
+        'petal-tint': '#FFECF0',
+        'pink-deep': '#A53363',
+        'pink-ink': '#3E001E',
+        'ink': '#23191C',
+        'ink-muted': '#695B5E',
+        'ink-subtle': '#837377',
+        'border-soft': '#F1DEE2',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-blush-bg text-ink antialiased">
+  <div class="mx-auto flex min-h-screen max-w-md flex-col bg-blush-bg pb-2xl">
+    <header class="flex items-center gap-sm px-xl pt-xl pb-md">
+      <a href="../home/Home.html" aria-label="返回首頁" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface-card text-ink shadow-sm transition-colors duration-state-change hover:bg-petal-tint">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </a>
+      <h1 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-ink">發布・上架商品</h1>
+    </header>
+
+    <main class="flex flex-1 flex-col gap-xl px-xl">
+      <form id="publish-form" class="flex flex-col gap-lg">
+        <button id="upload-zone" type="button" class="flex h-44 w-full flex-col items-center justify-center gap-sm rounded-xl bg-petal-soft text-pink-deep transition-colors duration-state-change hover:bg-petal-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-deep">
+          <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">add_a_photo</span>
+          <span id="upload-label" class="font-title text-title-md text-pink-deep" data-design-text-token="title-md">+ 上傳照片</span>
+        </button>
+
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-sm">
+          <span class="font-title text-title-md text-ink" data-design-text-token="title-md">商品名稱</span>
+          <input type="text" name="title" placeholder="請輸入商品名稱" required class="w-full rounded-lg border-0 bg-surface-card px-lg py-md font-body text-body-md text-ink placeholder:text-ink-subtle shadow-sm focus:ring-2 focus:ring-brand-pink">
+        </label>
+
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-sm">
+          <span class="font-title text-title-md text-ink" data-design-text-token="title-md">團體</span>
+          <select name="group" class="w-full rounded-lg border-0 bg-surface-card px-lg py-md font-body text-body-md text-ink shadow-sm focus:ring-2 focus:ring-brand-pink">
+            <option value>請選擇團體</option>
+            <option value="NCT WISH">NCT WISH</option>
+            <option value="RIIZE">RIIZE</option>
+            <option value="TXT">TXT</option>
+            <option value="aespa">aespa</option>
+          </select>
+        </label>
+
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-sm">
+          <span class="font-title text-title-md text-ink" data-design-text-token="title-md">種類</span>
+          <input type="text" name="category" placeholder="小卡・專輯・娃娃・手燈" class="w-full rounded-lg border-0 bg-surface-card px-lg py-md font-body text-body-md text-ink placeholder:text-ink-subtle shadow-sm focus:ring-2 focus:ring-brand-pink">
+        </label>
+
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-sm">
+          <span class="font-title text-title-md text-ink" data-design-text-token="title-md">價格</span>
+          <input type="number" name="price" inputmode="numeric" placeholder="NT$" class="w-full rounded-lg border-0 bg-surface-card px-lg py-md font-body text-body-md text-ink placeholder:text-ink-subtle tabular-nums shadow-sm focus:ring-2 focus:ring-brand-pink">
+        </label>
+
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-sm">
+          <span class="font-title text-title-md text-ink" data-design-text-token="title-md">狀態</span>
+          <input type="text" name="condition" placeholder="近全新・有使用痕跡" class="w-full rounded-lg border-0 bg-surface-card px-lg py-md font-body text-body-md text-ink placeholder:text-ink-subtle shadow-sm focus:ring-2 focus:ring-brand-pink">
+        </label>
+
+        <div id="publish-toast" hidden role="status" class="rounded-lg bg-surface-card px-lg py-md text-center font-label text-label-md text-pink-deep shadow-sm">
+          商品已成功上架至 SKY 市集！
+        </div>
+
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="mt-sm inline-flex w-full items-center justify-center rounded-full bg-brand-pink px-2xl py-lg font-label text-label-lg text-pink-ink shadow-sm transition-transform duration-state-change ease-state-change hover:opacity-90 active:scale-95">
+          <span data-design-text-token="label-lg">上架商品</span>
+        </button>
+      </form>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const uploadZone = document.getElementById('upload-zone');
+      const uploadLabel = document.getElementById('upload-label');
+      const form = document.getElementById('publish-form');
+      const toast = document.getElementById('publish-toast');
+
+      uploadZone.addEventListener('click', () => {
+        uploadLabel.textContent = '已選擇 1 張商品實拍圖';
+      });
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        toast.hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>

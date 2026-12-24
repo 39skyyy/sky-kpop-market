@@ -1,0 +1,6 @@
+{
+  "name": "SKY 周邊市集",
+  "description": "K-pop 二手周邊交換與買賣市集，支援商品搜尋、團體分類篩選、收藏、商品詳情購買與上架功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

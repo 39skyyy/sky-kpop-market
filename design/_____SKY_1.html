@@ -1,0 +1,255 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首頁 — SKY</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="df26cd3c03d9962a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-pink': '#FF7BAC',
+        'blush-bg': '#FFF5F8',
+        'surface-card': '#FFFFFF',
+        'petal-soft': '#FFD9E3',
+        'petal-tint': '#FFECF0',
+        'pink-deep': '#A53363',
+        'pink-ink': '#3E001E',
+        'ink': '#23191C',
+        'ink-muted': '#695B5E',
+        'ink-subtle': '#837377',
+        'border-soft': '#F1DEE2',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-blush-bg text-ink antialiased">
+  <div class="mx-auto flex min-h-screen max-w-md flex-col bg-blush-bg pb-3xl">
+    <header class="flex flex-col gap-md px-xl pt-xl pb-sm">
+      <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-pink-deep tracking-tight">SKY</h1>
+
+      <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="relative flex items-center">
+        <span class="sr-only font-label text-label-md" data-design-text-token="label-md">搜尋商品</span>
+        <span class="material-symbols-outlined pointer-events-none absolute left-lg text-title-md text-ink-subtle" aria-hidden="true">search</span>
+        <input id="search-input" type="search" placeholder="搜尋小卡、娃娃、專輯" class="w-full rounded-full border-0 bg-surface-card py-md pl-3xl pr-xl font-body text-body-md text-ink placeholder:text-ink-subtle shadow-sm focus:ring-2 focus:ring-brand-pink">
+      </label>
+    </header>
+
+    <main class="flex flex-1 flex-col gap-lg px-xl py-md pb-3xl">
+      <nav aria-label="團體分類" class="flex items-center gap-sm overflow-x-auto py-xs">
+        <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" data-group="全部" aria-pressed="true" type="button" class="filter-chip shrink-0 inline-flex items-center justify-center rounded-full bg-brand-pink px-lg py-sm font-label text-label-md text-pink-ink shadow-sm transition-colors duration-state-change">
+          <span data-design-text-token="label-md">全部</span>
+        </button>
+
+        <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-group="NCT WISH" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center justify-center rounded-full bg-surface-card px-lg py-sm font-label text-label-md text-ink shadow-sm transition-colors duration-state-change hover:bg-petal-tint">
+          <span data-design-text-token="label-md">NCT WISH</span>
+        </button>
+
+        <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-group="RIIZE" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center justify-center rounded-full bg-surface-card px-lg py-sm font-label text-label-md text-ink shadow-sm transition-colors duration-state-change hover:bg-petal-tint">
+          <span data-design-text-token="label-md">RIIZE</span>
+        </button>
+
+        <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-group="TXT" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center justify-center rounded-full bg-surface-card px-lg py-sm font-label text-label-md text-ink shadow-sm transition-colors duration-state-change hover:bg-petal-tint">
+          <span data-design-text-token="label-md">TXT</span>
+        </button>
+      </nav>
+
+      <section aria-label="熱門周邊商品" class="grid grid-cols-2 items-stretch gap-lg">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-group="NCT WISH" data-title="Sakuya小卡" class="product-card flex h-full flex-col rounded-xl bg-surface-card p-sm shadow-sm">
+          <div class="relative aspect-[4/5] w-full overflow-hidden rounded-md bg-petal-soft">
+            <a href="../item-detail/ItemDetail.html" class="block h-full w-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC78ITYQAHuKYBqAYAWx4h_PIJfQWNAVOmcw_54XiYlhQLGNuxHIlUUYuJ776PZzF_P0Z_krf5kBHfO967qtvIFy-kfUIx2LomCcHaKPhP-CzOLnFjWs5SGFJU3qQ9SWnYbzHAs48UBk048SAenZaNw4Jp-o4LLgGWXx4lf3xCRhTnR9UKtUCGVBKCYjhUxNzIFPDmNzp3jtT66bAYaWw5qRmw7XHaNTDJSV15sev418_9yuZYc4ue4B5_2" alt="Sakuya小卡" class="h-full w-full object-cover" data-stitch-original-src="c76005730e84ba26===../../images/sakuya_photocard.jpg">
+            </a>
+            <button type="button" aria-label="收藏 Sakuya小卡" aria-pressed="false" class="fav-btn absolute right-sm top-sm inline-flex h-8 w-8 items-center justify-center rounded-full bg-surface-card/90 text-pink-deep shadow-sm transition-transform duration-state-change active:scale-90">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+            </button>
+          </div>
+          <a href="../item-detail/ItemDetail.html" class="flex flex-1 flex-col items-center justify-center gap-xs px-xs py-sm text-center">
+            <h2 class="font-title text-title-md text-ink" data-design-text-token="title-md">Sakuya小卡</h2>
+            <p class="font-display text-label-lg text-pink-deep tabular-nums" data-design-text-token="label-lg">NT$350</p>
+          </a>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-group="NCT WISH" data-title="Sion王子娃" class="product-card flex h-full flex-col rounded-xl bg-surface-card p-sm shadow-sm">
+          <div class="relative aspect-[4/5] w-full overflow-hidden rounded-md bg-petal-soft">
+            <a href="../item-detail/ItemDetail.html" class="block h-full w-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxsRNfQUm5tpJv8xeWALsJfSfhW5Gl9pk5HRxWcQXpf6_5yozyo0lTbPuXkqI3z21_nKqW1lSZWhkrr6f0RhbhV8566NY0Rf3WzhtFcBnbOqIEmnin_9AYHaxBBei0O999BVAuzNm7CTmKJ9d_mHWeUvNImz3m3Pd6_UG3VMQLw--NIKcB8TkhZjh56wOQyIHVnaB7dpahn38DgrPr7rWr-VfKmUrVKc_p6Fkau6Nwne3NMw" alt="Sion王子娃" class="h-full w-full object-cover" data-stitch-original-src="d30cc585a1f5b10f===../../images/sion_doll.jpg">
+            </a>
+            <button type="button" aria-label="收藏 Sion王子娃" aria-pressed="false" class="fav-btn absolute right-sm top-sm inline-flex h-8 w-8 items-center justify-center rounded-full bg-surface-card/90 text-pink-deep shadow-sm transition-transform duration-state-change active:scale-90">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+            </button>
+          </div>
+          <a href="../item-detail/ItemDetail.html" class="flex flex-1 flex-col items-center justify-center gap-xs px-xs py-sm text-center">
+            <h2 class="font-title text-title-md text-ink" data-design-text-token="title-md">Sion王子娃</h2>
+            <p class="font-display text-label-lg text-pink-deep tabular-nums" data-design-text-token="label-lg">NT$700</p>
+          </a>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-group="NCT WISH" data-title="草莓sakupang" class="product-card flex h-full flex-col rounded-xl bg-surface-card p-sm shadow-sm">
+          <div class="relative aspect-[4/5] w-full overflow-hidden rounded-md bg-petal-soft">
+            <a href="../item-detail/ItemDetail.html" class="block h-full w-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWeKE4hjUDozFdyaaeeY3l_0tqUgerXLyKec7E5IiyDU-R4bMLaUYS2ft9-mdd9bidyfmp7K_nZzRPke-q1mcHR6NZ_dD8hvPy17sg9c2iyU3zw9N2Iu4qqYHhalMHQrAbrKsxyJ9FcfGc4kAjb7_pG0SjYhyvxI-hW6YipOawJLt9iM503liAWmCo2nBzpYme3WytjRHuLr86V6u41OVDaE2cP6BOAm4l93riXhaT_2FC8gHn3uRm5g" alt="草莓sakupang" class="h-full w-full object-cover" data-stitch-original-src="9bb8aa2df61e0cd6===../../images/sakupang_plush.jpg">
+            </a>
+            <button type="button" aria-label="收藏 草莓sakupang" aria-pressed="true" class="fav-btn absolute right-sm top-sm inline-flex h-8 w-8 items-center justify-center rounded-full bg-surface-card/90 text-pink-deep shadow-sm transition-transform duration-state-change active:scale-90">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+            </button>
+          </div>
+          <a href="../item-detail/ItemDetail.html" class="flex flex-1 flex-col items-center justify-center gap-xs px-xs py-sm text-center">
+            <h2 class="font-title text-title-md text-ink" data-design-text-token="title-md">草莓sakupang</h2>
+            <p class="font-display text-label-lg text-pink-deep tabular-nums" data-design-text-token="label-lg">NT$2000</p>
+          </a>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-group="NCT WISH" data-title="NCT二代手燈" class="product-card flex h-full flex-col rounded-xl bg-surface-card p-sm shadow-sm">
+          <div class="relative aspect-[4/5] w-full overflow-hidden rounded-md bg-petal-soft">
+            <a href="../item-detail/ItemDetail.html" class="block h-full w-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDj_tlF-Clh6b3ixjJxhuYOwAZaKRQqKKVG-8jYXPr2mJUTSiZOnH9fJ3N9Z29JztTMoFE9d0xuoGNgkofpa9qrlWnYWj1W_ya4pjubb-6oFDZBKALg0gQJaEf_xuEFOXMRTaymS7zBtyBCmOXDs8t0YlPP3NaK9Sy6CK7XcR8OSIoxKLv_Gd_wHB8r51aVVL3Hjqa5tvVwbFR4FRWeIcM_-49Js6hDUOWh7DfUmx5yedaVWDZPQgiiCw" alt="NCT二代手燈" class="h-full w-full object-cover" data-stitch-original-src="8782320ff4bef4ff===../../images/nct_lightstick.jpg">
+            </a>
+            <button type="button" aria-label="收藏 NCT二代手燈" aria-pressed="false" class="fav-btn absolute right-sm top-sm inline-flex h-8 w-8 items-center justify-center rounded-full bg-surface-card/90 text-pink-deep shadow-sm transition-transform duration-state-change active:scale-90">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+            </button>
+          </div>
+          <a href="../item-detail/ItemDetail.html" class="flex flex-1 flex-col items-center justify-center gap-xs px-xs py-sm text-center">
+            <h2 class="font-title text-title-md text-ink" data-design-text-token="title-md">NCT二代手燈</h2>
+            <p class="font-display text-label-lg text-pink-deep tabular-nums" data-design-text-token="label-lg">NT$1200</p>
+          </a>
+        </article>
+      </section>
+    </main>
+
+    <nav aria-label="主要導覽列" class="fixed bottom-0 left-1/2 z-30 w-full max-w-md -translate-x-1/2 border-t border-border-soft bg-surface-card px-md pb-md pt-sm shadow-lg">
+      <div class="grid grid-cols-5 items-end text-center">
+        <a href="../home/Home.html" aria-current="page" class="flex flex-col items-center gap-xs py-xs text-pink-deep">
+          <span class="font-label text-label-md" data-design-text-token="label-md">首頁</span>
+        </a>
+        <a href="#categories" class="flex flex-col items-center gap-xs py-xs text-ink-muted hover:text-pink-deep">
+          <span class="font-label text-label-md" data-design-text-token="label-md">分類</span>
+        </a>
+        <div class="flex flex-col items-center gap-xs">
+          <a href="../publish/Publish.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="發布商品" class="-mt-2xl inline-flex h-12 w-12 items-center justify-center rounded-full bg-brand-pink text-pink-ink shadow-md transition-transform duration-state-change hover:opacity-90 active:scale-95">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add</span>
+          </a>
+          <span class="font-label text-label-md text-ink-muted" data-design-text-token="label-md">發布</span>
+        </div>
+        <a href="#favorites" class="flex flex-col items-center gap-xs py-xs text-ink-muted hover:text-pink-deep">
+          <span class="font-label text-label-md" data-design-text-token="label-md">收藏</span>
+        </a>
+        <a href="../profile/Profile.html" class="flex flex-col items-center gap-xs py-xs text-ink-muted hover:text-pink-deep">
+          <span class="font-label text-label-md" data-design-text-token="label-md">我的</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      const chips = document.querySelectorAll('.filter-chip');
+      const cards = document.querySelectorAll('.product-card');
+      const searchInput = document.getElementById('search-input');
+
+      let activeGroup = '全部';
+
+      function filterCards() {
+        const query = (searchInput.value || '').trim().toLowerCase();
+        cards.forEach((card) => {
+          const title = (card.dataset.title || '').toLowerCase();
+          const group = card.dataset.group || '';
+          const matchGroup = activeGroup === '全部' || group === activeGroup;
+          const matchQuery = !query || title.includes(query);
+          card.hidden = !(matchGroup && matchQuery);
+        });
+      }
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeGroup = chip.dataset.group;
+          chips.forEach((c) => {
+            const isSelected = c === chip;
+            c.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+            c.className = isSelected
+              ? 'filter-chip shrink-0 inline-flex items-center justify-center rounded-full bg-brand-pink px-lg py-sm font-label text-label-md text-pink-ink shadow-sm transition-colors duration-state-change'
+              : 'filter-chip shrink-0 inline-flex items-center justify-center rounded-full bg-surface-card px-lg py-sm font-label text-label-md text-ink shadow-sm transition-colors duration-state-change hover:bg-petal-tint';
+          });
+          filterCards();
+        });
+      });
+
+      searchInput.addEventListener('input', filterCards);
+
+      document.querySelectorAll('.fav-btn').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const pressed = btn.getAttribute('aria-pressed') === 'true';
+          btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+          const icon = btn.querySelector('.material-symbols-outlined');
+          icon.style.fontVariationSettings = pressed ? "'FILL' 0" : "'FILL' 1";
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
