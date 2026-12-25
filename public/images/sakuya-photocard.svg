@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-labelledby="title">
+  <title id="title">Sakuya小卡</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF5F8" />
+      <stop offset="55%" stop-color="#FFECF0" />
+      <stop offset="100%" stop-color="#FFD9E3" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#FFF5F8" />
+      <stop offset="100%" stop-color="#FFE0EC" />
+    </linearGradient>
+    <linearGradient id="pinkAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF9DC2" />
+      <stop offset="100%" stop-color="#FF7BAC" />
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#FFECF0" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#A53363" flood-opacity="0.16" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="500" fill="url(#bg)" />
+  <circle cx="62" cy="74" r="56" fill="#FFFFFF" opacity="0.55" />
+  <circle cx="348" cy="118" r="42" fill="#FF7BAC" opacity="0.12" />
+  <circle cx="330" cy="410" r="68" fill="#FFFFFF" opacity="0.45" />
+  <circle cx="68" cy="390" r="34" fill="#FF7BAC" opacity="0.1" />
+
+  <!-- Subtle polka dots -->
+  <g fill="#FF7BAC" opacity="0.22">
+    <circle cx="52" cy="180" r="4" />
+    <circle cx="352" cy="240" r="5" />
+    <circle cx="315" cy="72" r="3.5" />
+    <circle cx="88" cy="310" r="3.5" />
+    <circle cx="342" cy="340" r="4" />
+    <circle cx="56" cy="260" r="3" />
+  </g>
+
+  <!-- Back decorative card -->
+  <g transform="rotate(7 200 225)">
+    <rect x="116" y="78" width="176" height="264" rx="22" fill="#FFD9E3" stroke="#FFFFFF" stroke-width="4" opacity="0.9" />
+  </g>
+
+  <!-- Main Photocard (in clear sleeve / toploader) -->
+  <g transform="rotate(-4 200 225)" filter="url(#softShadow)">
+    <!-- Outer clear sleeve -->
+    <rect x="100" y="66" width="200" height="292" rx="24" fill="#FFFFFF" fill-opacity="0.72" stroke="#FFFFFF" stroke-width="3" />
+    <!-- Inner card -->
+    <rect x="112" y="78" width="176" height="268" rx="18" fill="url(#cardGrad)" stroke="#FFC0D6" stroke-width="2" />
+
+    <!-- Top inner arched frame -->
+    <path d="M128 164 A72 68 0 0 1 272 164 L272 288 Q272 300 260 300 L140 300 Q128 300 128 288 Z" fill="#FFECF0" stroke="#FFB6D0" stroke-width="2" />
+
+    <!-- Soft inner clouds/rings -->
+    <circle cx="200" cy="196" r="58" fill="#FFFFFF" opacity="0.85" />
+    <circle cx="200" cy="196" r="46" fill="none" stroke="#FF7BAC" stroke-width="2" stroke-dasharray="5 5" opacity="0.6" />
+
+    <!-- Big Center Heart -->
+    <path d="M200 232 C200 232 158 206 158 180 C158 165 170 155 182 155 C191 155 197 161 200 167 C203 161 209 155 218 155 C230 155 242 165 242 180 C242 206 200 232 200 232 Z" fill="url(#pinkAccent)" />
+    <!-- Heart glossy highlight -->
+    <path d="M172 178 C172 170 178 164 185 164" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+
+    <!-- Small floating hearts inside card -->
+    <path d="M150 256 C150 256 141 250 141 244 C141 240 144 238 146.5 238 C148.5 238 149.5 239.5 150 241 C150.5 239.5 151.5 238 153.5 238 C156 238 159 240 159 244 C159 250 150 256 150 256 Z" fill="#FF9DC2" />
+    <path d="M250 142 C250 142 242 137 242 131.5 C242 128 244.5 126 247 126 C248.5 126 249.5 127 250 128.5 C250.5 127 251.5 126 253 126 C255.5 126 258 128 258 131.5 C258 137 250 142 250 142 Z" fill="#FF7BAC" opacity="0.8" />
+
+    <!-- Decorative caption lines on photocard -->
+    <rect x="164" y="266" width="72" height="8" rx="4" fill="#FF7BAC" opacity="0.45" />
+    <rect x="178" y="280" width="44" height="5" rx="2.5" fill="#A53363" opacity="0.25" />
+
+    <!-- Card bottom tag strip -->
+    <circle cx="134" cy="322" r="5" fill="#FF7BAC" />
+    <circle cx="150" cy="322" r="4" fill="#FFC0D6" />
+    <rect x="206" y="318" width="60" height="8" rx="4" fill="#FFD9E3" />
+
+    <!-- Ribbon bow sticker on top-right corner of sleeve -->
+    <g transform="translate(278 78) rotate(18)">
+      <ellipse cx="-14" cy="-2" rx="14" ry="9" fill="#FF7BAC" stroke="#FFFFFF" stroke-width="2" />
+      <ellipse cx="14" cy="-2" rx="14" ry="9" fill="#FF7BAC" stroke="#FFFFFF" stroke-width="2" />
+      <path d="M-4 4 L-12 22 L-3 18 L1 22 L2 4 Z" fill="#FF9DC2" />
+      <path d="M4 4 L12 22 L3 18 L-1 22 L-2 4 Z" fill="#FF7BAC" />
+      <circle cx="0" cy="0" r="6" fill="#A53363" stroke="#FFFFFF" stroke-width="2" />
+    </g>
+
+    <!-- Holographic diagonal sheen -->
+    <rect x="112" y="78" width="176" height="268" rx="18" fill="url(#sheen)" />
+  </g>
+
+  <!-- Sparkle stars around card -->
+  <g fill="#FF7BAC">
+    <path d="M74 116 L77 125 L86 128 L77 131 L74 140 L71 131 L62 128 L71 125 Z" />
+    <path d="M332 184 L334.5 192 L342 194.5 L334.5 197 L332 205 L329.5 197 L322 194.5 L329.5 192 Z" opacity="0.8" />
+    <path d="M84 294 L86 300 L92 302 L86 304 L84 310 L82 304 L76 302 L82 300 Z" opacity="0.7" />
+  </g>
+  <g fill="#FFFFFF">
+    <path d="M312 318 L314.5 326 L322 328.5 L314.5 331 L312 339 L309.5 331 L302 328.5 L309.5 326 Z" />
+    <path d="M112 72 L114 78 L120 80 L114 82 L112 88 L110 82 L104 80 L110 78 Z" />
+  </g>
+
+  <!-- Bottom Label Pill -->
+  <g filter="url(#softShadow)">
+    <rect x="76" y="400" width="248" height="58" rx="29" fill="#FFFFFF" stroke="#FFD9E3" stroke-width="3" />
+  </g>
+  <text x="200" y="438" text-anchor="middle" font-family="'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', 'Hiragino Sans', sans-serif" font-size="26" font-weight="700" fill="#3E001E" letter-spacing="1">Sakuya小卡</text>
+</svg>

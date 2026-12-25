@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-labelledby="title">
+  <title id="title">NCT二代手燈</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF5F8" />
+      <stop offset="55%" stop-color="#FFECF0" />
+      <stop offset="100%" stop-color="#FFD9E3" />
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#FFB6D2" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#FF7BAC" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cubeFront" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#FFE0EC" />
+      <stop offset="100%" stop-color="#FF9DC2" />
+    </linearGradient>
+    <linearGradient id="cubeSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF9DC2" />
+      <stop offset="100%" stop-color="#FF7BAC" />
+    </linearGradient>
+    <linearGradient id="handleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#FFF5F8" />
+      <stop offset="100%" stop-color="#FFD9E3" />
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#A53363" flood-opacity="0.16" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="500" fill="url(#bg)" />
+
+  <!-- Radiant Light Halo -->
+  <circle cx="204" cy="158" r="136" fill="url(#halo)" />
+  <circle cx="204" cy="158" r="100" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.7" />
+  <circle cx="204" cy="158" r="120" fill="none" stroke="#FF7BAC" stroke-width="2" stroke-dasharray="6 8" opacity="0.4" />
+
+  <!-- Light rays -->
+  <g stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.8">
+    <line x1="204" y1="36" x2="204" y2="56" />
+    <line x1="102" y1="102" x2="118" y2="114" />
+    <line x1="306" y1="102" x2="290" y2="114" />
+    <line x1="86" y1="176" x2="106" y2="174" />
+    <line x1="322" y1="176" x2="302" y2="174" />
+  </g>
+
+  <!-- Lightstick (slightly tilted dynamically) -->
+  <g transform="rotate(-12 200 225)" filter="url(#softShadow)">
+    <!-- Wrist strap loop -->
+    <path d="M196 346 C188 378 232 396 248 366 C262 340 232 320 214 338" fill="none" stroke="#FF7BAC" stroke-width="7" stroke-linecap="round" />
+    <circle cx="202" cy="346" r="6" fill="#A53363" />
+
+    <!-- Bottom end cap -->
+    <rect x="176" y="326" width="48" height="22" rx="11" fill="#FF7BAC" stroke="#FFFFFF" stroke-width="2.5" />
+
+    <!-- Sleek Handle -->
+    <rect x="180" y="214" width="40" height="122" rx="14" fill="url(#handleGrad)" stroke="#FFC0D6" stroke-width="3" />
+    <!-- Neck collar ring -->
+    <rect x="170" y="206" width="60" height="22" rx="10" fill="#FF9DC2" stroke="#FFFFFF" stroke-width="3" />
+    <!-- Power button -->
+    <rect x="190" y="246" width="20" height="34" rx="10" fill="#FFFFFF" stroke="#FF7BAC" stroke-width="2.5" />
+    <circle cx="200" cy="260" r="4.5" fill="#FF7BAC" />
+    <rect x="194" y="294" width="12" height="18" rx="6" fill="#FFD9E3" />
+
+    <!-- Iconic Cube Lightstick Head -->
+    <g transform="translate(200 144)">
+      <!-- Glowing translucent outer cube -->
+      <rect x="-66" y="-66" width="132" height="132" rx="20" fill="url(#cubeFront)" stroke="#FFFFFF" stroke-width="5" />
+      <!-- Side bevel panels for 3D v2 look -->
+      <path d="M36 -62 L58 -40 L58 46 L36 62 Z" fill="url(#cubeSide)" opacity="0.28" />
+      <path d="M-36 -62 L-58 -40 L-58 46 L-36 62 Z" fill="#FFFFFF" opacity="0.45" />
+
+      <!-- Inner glowing frame -->
+      <rect x="-46" y="-46" width="92" height="92" rx="14" fill="#FFFFFF" fill-opacity="0.72" stroke="#FF9DC2" stroke-width="2.5" />
+
+      <!-- Central geometric star/heart emblem -->
+      <path d="M0 -30 L9 -9 L30 0 L9 9 L0 30 L-9 9 L-30 0 L-9 -9 Z" fill="#FF7BAC" />
+      <path d="M0 -16 L4.5 -4.5 L16 0 L4.5 4.5 L0 16 L-4.5 4.5 L-16 0 L-4.5 -4.5 Z" fill="#FFFFFF" />
+
+      <!-- Glossy glass reflection -->
+      <path d="M-50 -48 Q-20 -58 18 -48" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.85" />
+      <circle cx="-40" cy="-30" r="5" fill="#FFFFFF" opacity="0.9" />
+    </g>
+  </g>
+
+  <!-- Sparkles around lightstick -->
+  <g fill="#FF7BAC">
+    <path d="M88 122 L91 131 L100 134 L91 137 L88 146 L85 137 L76 134 L85 131 Z" />
+    <path d="M320 206 L323 215 L332 218 L323 221 L320 230 L317 221 L308 218 L317 215 Z" opacity="0.85" />
+    <path d="M110 278 L112 284 L118 286 L112 288 L110 294 L108 288 L102 286 L108 284 Z" opacity="0.75" />
+  </g>
+  <g fill="#FFFFFF">
+    <path d="M294 74 L297 83 L306 86 L297 89 L294 98 L291 89 L282 86 L291 83 Z" />
+    <circle cx="96" cy="218" r="4.5" />
+    <circle cx="312" cy="296" r="4" />
+  </g>
+
+  <!-- Bottom Label Pill -->
+  <g filter="url(#softShadow)">
+    <rect x="64" y="400" width="272" height="58" rx="29" fill="#FFFFFF" stroke="#FFD9E3" stroke-width="3" />
+  </g>
+  <text x="200" y="438" text-anchor="middle" font-family="'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', 'Hiragino Sans', sans-serif" font-size="25" font-weight="700" fill="#3E001E" letter-spacing="0.5">NCT二代手燈</text>
+</svg>

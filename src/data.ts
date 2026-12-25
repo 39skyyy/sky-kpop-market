@@ -1,7 +1,7 @@
 import type { OrderRecord, Product, UserProfile } from './types';
 
 export const STORAGE_KEYS = {
-  products: 'sky_market_products_v1',
+  products: 'sky_market_products_v2',
   favorites: 'sky_market_favorites_v1',
   orders: 'sky_market_orders_v1',
   profile: 'sky_market_profile_v1',
@@ -17,8 +17,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     condition: '近全新',
     tradeMethod: '面交、郵寄',
     description: '抽到重複的所以出掉，卡面無損，會用硬紙板加硬卡套包裝寄出',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrC78ITYQAHuKYBqAYAWx4h_PIJfQWNAVOmcw_54XiYlhQLGNuxHIlUUYuJ776PZzF_P0Z_krf5kBHfO967qtvIFy-kfUIx2LomCcHaKPhP-CzOLnFjWs5SGFJU3qQ9SWnYbzHAs48UBk048SAenZaNw4Jp-o4LLgGWXx4lf3xCRhTnR9UKtUCGVBKCYjhUxNzIFPDmNzp3jtT66bAYaWw5qRmw7XHaNTDJSV15sev418_9yuZYc4ue4B5_2',
+    imageUrl: import.meta.env.BASE_URL + 'images/sakuya-photocard.svg',
     createdAt: 1735000400000,
     isMine: false,
   },
@@ -31,8 +30,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     condition: '近全新',
     tradeMethod: '面交、賣貨便',
     description: '僅拆封拍照確認款式，保存良好無污漬，附原包裝袋寄出',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDxsRNfQUm5tpJv8xeWALsJfSfhW5Gl9pk5HRxWcQXpf6_5yozyo0lTbPuXkqI3z21_nKqW1lSZWhkrr6f0RhbhV8566NY0Rf3WzhtFcBnbOqIEmnin_9AYHaxBBei0O999BVAuzNm7CTmKJ9d_mHWeUvNImz3m3Pd6_UG3VMQLw--NIKcB8TkhZjh56wOQyIHVnaB7dpahn38DgrPr7rWr-VfKmUrVKc_p6Fkau6Nwne3NMw',
+    imageUrl: import.meta.env.BASE_URL + 'images/sion-prince-doll.svg',
     createdAt: 1735000300000,
     isMine: false,
   },
@@ -45,8 +43,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     condition: '全新未拆',
     tradeMethod: '郵寄、賣貨便',
     description: '官方購入正版草莓sakupang，全新未拆封，出貨會使用氣泡紙妥善保護',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBWeKE4hjUDozFdyaaeeY3l_0tqUgerXLyKec7E5IiyDU-R4bMLaUYS2ft9-mdd9bidyfmp7K_nZzRPke-q1mcHR6NZ_dD8hvPy17sg9c2iyU3zw9N2Iu4qqYHhalMHQrAbrKsxyJ9FcfGc4kAjb7_pG0SjYhyvxI-hW6YipOawJLt9iM503liAWmCo2nBzpYme3WytjRHuLr86V6u41OVDaE2cP6BOAm4l93riXhaT_2FC8gHn3uRm5g',
+    imageUrl: import.meta.env.BASE_URL + 'images/strawberry-sakupang.svg',
     createdAt: 1735000200000,
     isMine: false,
   },
@@ -59,8 +56,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     condition: '九成新',
     tradeMethod: '面交、宅配',
     description: '僅帶去過一次演唱會，燈光與藍牙功能皆正常，含外盒與手繩（不含電池）',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDj_tlF-Clh6b3ixjJxhuYOwAZaKRQqKKVG-8jYXPr2mJUTSiZOnH9fJ3N9Z29JztTMoFE9d0xuoGNgkofpa9qrlWnYWj1W_ya4pjubb-6oFDZBKALg0gQJaEf_xuEFOXMRTaymS7zBtyBCmOXDs8t0YlPP3NaK9Sy6CK7XcR8OSIoxKLv_Gd_wHB8r51aVVL3Hjqa5tvVwbFR4FRWeIcM_-49Js6hDUOWh7DfUmx5yedaVWDZPQgiiCw',
+    imageUrl: import.meta.env.BASE_URL + 'images/nct-lightstick-v2.svg',
     createdAt: 1735000100000,
     isMine: false,
   },

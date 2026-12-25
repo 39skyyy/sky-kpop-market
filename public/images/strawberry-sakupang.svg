@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-labelledby="title">
+  <title id="title">草莓sakupang</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF5F8" />
+      <stop offset="55%" stop-color="#FFECF0" />
+      <stop offset="100%" stop-color="#FFD9E3" />
+    </linearGradient>
+    <linearGradient id="berryHood" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FF8CB6" />
+      <stop offset="100%" stop-color="#F55B8F" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9BE2A8" />
+      <stop offset="100%" stop-color="#69C47B" />
+    </linearGradient>
+    <linearGradient id="pandaBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#FFF1F6" />
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#A53363" flood-opacity="0.16" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="500" fill="url(#bg)" />
+  <circle cx="200" cy="224" r="144" fill="#FFFFFF" opacity="0.58" />
+  <circle cx="70" cy="110" r="42" fill="#FF7BAC" opacity="0.12" />
+  <circle cx="338" cy="100" r="28" fill="#FFFFFF" opacity="0.6" />
+  <circle cx="336" cy="342" r="48" fill="#FF7BAC" opacity="0.1" />
+
+  <!-- Ground shadow -->
+  <ellipse cx="200" cy="360" rx="84" ry="16" fill="#A53363" opacity="0.14" />
+
+  <!-- Strawberry Panda Plushie -->
+  <g filter="url(#softShadow)">
+    <!-- Panda rounded feet -->
+    <ellipse cx="164" cy="340" rx="24" ry="16" fill="#A53363" opacity="0.82" />
+    <ellipse cx="164" cy="340" rx="11" ry="7" fill="#FFD9E3" />
+    <ellipse cx="236" cy="340" rx="24" ry="16" fill="#A53363" opacity="0.82" />
+    <ellipse cx="236" cy="340" rx="11" ry="7" fill="#FFD9E3" />
+
+    <!-- Panda arms -->
+    <ellipse cx="122" cy="284" rx="20" ry="30" transform="rotate(32 122 284)" fill="#A53363" opacity="0.82" />
+    <ellipse cx="278" cy="284" rx="20" ry="30" transform="rotate(-32 278 284)" fill="#A53363" opacity="0.82" />
+
+    <!-- Plump panda body in strawberry costume -->
+    <ellipse cx="200" cy="288" rx="74" ry="64" fill="url(#berryHood)" stroke="#FFFFFF" stroke-width="4" />
+    <!-- White belly patch -->
+    <ellipse cx="200" cy="296" rx="46" ry="40" fill="url(#pandaBody)" />
+    <!-- Strawberry seeds on body -->
+    <g fill="#FFF5F8" opacity="0.9">
+      <ellipse cx="144" cy="268" rx="3.5" ry="6" transform="rotate(-20 144 268)" />
+      <ellipse cx="256" cy="268" rx="3.5" ry="6" transform="rotate(20 256 268)" />
+      <ellipse cx="148" cy="312" rx="3.5" ry="5.5" transform="rotate(-12 148 312)" />
+      <ellipse cx="252" cy="312" rx="3.5" ry="5.5" transform="rotate(12 252 312)" />
+    </g>
+
+    <!-- Cute collar bow -->
+    <path d="M182 246 L200 254 L182 262 Z" fill="#FFFFFF" />
+    <path d="M218 246 L200 254 L218 262 Z" fill="#FFFFFF" />
+    <circle cx="200" cy="254" r="6" fill="#FF7BAC" stroke="#FFFFFF" stroke-width="2" />
+
+    <!-- Panda round ears peeking out of strawberry hood -->
+    <circle cx="136" cy="130" r="24" fill="#A53363" opacity="0.85" />
+    <circle cx="136" cy="130" r="12" fill="#FFD9E3" />
+    <circle cx="264" cy="130" r="24" fill="#A53363" opacity="0.85" />
+    <circle cx="264" cy="130" r="12" fill="#FFD9E3" />
+
+    <!-- Strawberry hood outer shape -->
+    <ellipse cx="200" cy="186" rx="84" ry="74" fill="url(#berryHood)" stroke="#FFFFFF" stroke-width="4" />
+
+    <!-- Seeds on strawberry hood -->
+    <g fill="#FFF5F8" opacity="0.85">
+      <ellipse cx="142" cy="158" rx="3.5" ry="6" transform="rotate(-24 142 158)" />
+      <ellipse cx="258" cy="158" rx="3.5" ry="6" transform="rotate(24 258 158)" />
+      <ellipse cx="130" cy="196" rx="3.5" ry="6" transform="rotate(-8 130 196)" />
+      <ellipse cx="270" cy="196" rx="3.5" ry="6" transform="rotate(8 270 196)" />
+      <ellipse cx="152" cy="236" rx="3" ry="5" transform="rotate(18 152 236)" />
+      <ellipse cx="248" cy="236" rx="3" ry="5" transform="rotate(-18 248 236)" />
+    </g>
+
+    <!-- Cute strawberry leaf crown on top -->
+    <g transform="translate(200 112)">
+      <path d="M0 0 C-20 -16 -38 -8 -44 6 C-28 6 -16 14 0 8 C16 14 28 6 44 6 C38 -8 20 -16 0 0 Z" fill="url(#leafGrad)" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" />
+      <path d="M0 4 C-14 -14 -10 -28 0 -30 C10 -28 14 -14 0 4 Z" fill="url(#leafGrad)" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" />
+      <path d="M0 -24 C2 -36 10 -40 12 -38" fill="none" stroke="#69C47B" stroke-width="5" stroke-linecap="round" />
+    </g>
+
+    <!-- Panda face opening inside strawberry hood -->
+    <ellipse cx="200" cy="192" rx="64" ry="54" fill="url(#pandaBody)" />
+
+    <!-- Cute panda eye patches (soft plum/pinkish-brown to match SKY theme) -->
+    <ellipse cx="172" cy="188" rx="16" ry="14" transform="rotate(-16 172 188)" fill="#A53363" opacity="0.82" />
+    <ellipse cx="228" cy="188" rx="16" ry="14" transform="rotate(16 228 188)" fill="#A53363" opacity="0.82" />
+
+    <!-- Sparkly plush eyes -->
+    <circle cx="173" cy="188" r="6" fill="#3E001E" />
+    <circle cx="175" cy="185.5" r="2.2" fill="#FFFFFF" />
+    <circle cx="227" cy="188" r="6" fill="#3E001E" />
+    <circle cx="229" cy="185.5" r="2.2" fill="#FFFFFF" />
+
+    <!-- Rosy cheeks -->
+    <ellipse cx="155" cy="208" rx="11" ry="7" fill="#FF7BAC" opacity="0.45" />
+    <ellipse cx="245" cy="208" rx="11" ry="7" fill="#FF7BAC" opacity="0.45" />
+
+    <!-- Cute panda nose & mouth -->
+    <ellipse cx="200" cy="202" rx="6.5" ry="4.5" fill="#3E001E" />
+    <path d="M192 210 Q196 216 200 210 Q204 216 208 210" fill="none" stroke="#3E001E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Floating mini strawberry icon on left -->
+  <g transform="translate(76 232) rotate(-18)">
+    <path d="M0 -8 C10 -8 14 2 10 12 C6 20 0 24 0 24 C0 24 -6 20 -10 12 C-14 2 -10 -8 0 -8 Z" fill="#FF7BAC" stroke="#FFFFFF" stroke-width="2" />
+    <path d="M-8 -8 Q0 -2 8 -8 Q4 -15 0 -10 Q-4 -15 -8 -8 Z" fill="#69C47B" />
+    <circle cx="-4" cy="4" r="1.4" fill="#FFF5F8" />
+    <circle cx="4" cy="4" r="1.4" fill="#FFF5F8" />
+    <circle cx="0" cy="12" r="1.4" fill="#FFF5F8" />
+  </g>
+
+  <!-- Sparkle stars -->
+  <g fill="#FF7BAC">
+    <path d="M326 172 L328.5 180 L336 182.5 L328.5 185 L326 193 L323.5 185 L316 182.5 L323.5 180 Z" />
+    <path d="M90 148 L92 154 L98 156 L92 158 L90 164 L88 158 L82 156 L88 154 Z" opacity="0.75" />
+  </g>
+  <g fill="#FFFFFF">
+    <path d="M318 286 L321 295 L330 298 L321 301 L318 310 L315 301 L306 298 L315 295 Z" />
+    <circle cx="88" cy="316" r="4.5" />
+  </g>
+
+  <!-- Bottom Label Pill -->
+  <g filter="url(#softShadow)">
+    <rect x="64" y="400" width="272" height="58" rx="29" fill="#FFFFFF" stroke="#FFD9E3" stroke-width="3" />
+  </g>
+  <text x="200" y="438" text-anchor="middle" font-family="'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', 'Hiragino Sans', sans-serif" font-size="25" font-weight="700" fill="#3E001E" letter-spacing="0.5">草莓sakupang</text>
+</svg>
